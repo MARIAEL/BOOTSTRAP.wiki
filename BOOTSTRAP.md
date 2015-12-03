@@ -1,1 +1,1 @@
-[w3SCHOOLS](http://www.w3schools.com/bootstrap/bootstrap_get_started.asp)
+[W3SCHOOLS](http://www.w3schools.com/bootstrap/bootstrap_get_started.asp)
