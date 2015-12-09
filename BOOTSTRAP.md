@@ -37,7 +37,7 @@ A continuación seguiremos con el sistema de rejilla, donde tenemos los siguient
 **sm** small  
 **xs** extra small  
 
-Ahora crearemos las columnas dentro de un **well**  
+Ahora crearemos un **well** para cada columna  
 
 ```html
 <div class="container">
@@ -53,3 +53,4 @@ Ahora crearemos las columnas dentro de un **well**
 </div>
 ```  
 
+[Más info sobre tamaños ](http://getbootstrap.com/css/#grid-options)
