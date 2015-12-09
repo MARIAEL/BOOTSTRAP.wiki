@@ -57,3 +57,4 @@ Ahora crearemos un **well** para cada columna
 
 Si definimos el tamaño md funcionará en lg pero no hacia los tamaños menores.  
 
+Si definimos el tamaño xs funcionará también para el sm si no lo hemos definido. 
