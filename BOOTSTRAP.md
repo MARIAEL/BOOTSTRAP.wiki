@@ -36,3 +36,20 @@ A continuación seguiremos con el sistema de rejilla, donde tenemos los siguient
 **md** medium  
 **sm** small  
 **xs** extra small  
+
+Ahora crearemos las columnas dentro de un **well**  
+
+```html
+<div class="container">
+	<div class="row">
+		<div class="col-lg-6">
+		<div class="well">fila 1</div>
+		</div>
+		<div class="col-lg-6">
+		<div class="well">fila 2</div>
+		</div>
+	</div>
+  
+</div>
+```  
+
