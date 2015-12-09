@@ -22,4 +22,11 @@ Podemos buscar el código básico en este link: [codigo basico](http://www.w3sch
 
 </body>
 </html>
-```
+```  
+
+Cuando creemos una página web, lo primero que hemos de hacer es importar el código de bootstrap indicándolo en el head (tal y como podemos ver más arriba).  
+
+En segundo lugar hemos de crear un **div container**  
+Y dentro del container pondremos las **row** que vayamos necesitando.  
+(div.row +TAB)  
+
