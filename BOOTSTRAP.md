@@ -4,7 +4,7 @@ Podemos buscar el código básico en este link: [codigo basico](http://www.w3sch
 ```html
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
   <title>Bootstrap Example</title>
   <meta charset="utf-8">
