@@ -53,4 +53,7 @@ Ahora crearemos un **well** para cada columna
 </div>
 ```  
 
-[Más info sobre tamaños ](http://getbootstrap.com/css/#grid-options)
+[Más info sobre tamaños ](http://getbootstrap.com/css/#grid-options)  
+
+Si definimos el tamaño md funcionará en lg pero no hacia los tamaños menores.  
+
