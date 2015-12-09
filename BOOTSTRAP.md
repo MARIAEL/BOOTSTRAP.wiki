@@ -32,7 +32,7 @@ Y dentro del container pondremos las **row** que vayamos necesitando.
 
 A continuación seguiremos con el sistema de rejilla, donde tenemos los siguientes tamaños:  
 
-lg large  
-md medium  
-sm small  
-xs extra small  
+**lg** large  
+**md** medium  
+**sm** small  
+**xs** extra small  
