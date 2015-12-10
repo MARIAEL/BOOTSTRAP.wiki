@@ -47,4 +47,4 @@ delante de la foto que queramos que baje.
 
 En este ejemplo delante de la tercera imagen.  
 
-Nótese que al poner la imagen, hemos de poner la ```htmlclass="img-responsive"```
+Nótese que al poner la imagen, hemos de poner la ```class="img-responsive"```
