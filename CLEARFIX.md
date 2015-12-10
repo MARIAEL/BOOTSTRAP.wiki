@@ -43,8 +43,10 @@ En el navegador veríamos
 Hemos de poner la class clearfix  
   ```<div class="clearfix hidden-md hidden-lg"></div>```  
 
-delante de la foto que queramos que baje.  
+delante de la foto que queramos que baje.   
+
+Pondremos hidden para los tamaños en que queremos que no se aplique.
 
 En este ejemplo delante de la tercera imagen.  
 
-Nótese que al poner la imagen, hemos de poner la ```class="img-responsive"```
+Nótese que al poner la imagen, hemos de poner la ```class="img-responsive"``` para que se adapte a los dispositivos pequeños.
