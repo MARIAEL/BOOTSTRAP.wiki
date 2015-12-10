@@ -41,7 +41,7 @@ En el navegador veríamos
 ![](http://grabilla.com/05c0a-1d8395e4-0fcd-4442-a098-f68da7f082aa.png)
 
 Hemos de poner la class clearfix  
-  ```html<div class="clearfix hidden-md hidden-lg"></div>```  
+  ```<div class="clearfix hidden-md hidden-lg"></div>```  
 
 delante de la foto que queramos que baje.  
 
