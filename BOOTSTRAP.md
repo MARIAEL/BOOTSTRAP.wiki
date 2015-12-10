@@ -120,4 +120,7 @@ Este podría ser el código de nuestra estructura básica
 
 En el navegador lo veríamos poco definido, pero ya se vislumbra la estructura que le queremos dar.  
 
-![](http://grabilla.com/05c0a-2fc9e51e-fe21-421b-9951-e3687e58cbb1.png)
+![](http://grabilla.com/05c0a-2fc9e51e-fe21-421b-9951-e3687e58cbb1.png)  
+
+El paso siguiente sería ir dando contenido a cada **col**  
+
