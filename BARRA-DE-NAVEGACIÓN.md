@@ -31,11 +31,7 @@ Código básico de una barra de menú en Bootstrap:
 		</ul>
 	</div>	
 	</nav>
-
-
 <div class="container-fluid">
- 
- 	
  
 </div>
 
