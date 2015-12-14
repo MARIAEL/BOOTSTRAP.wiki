@@ -1,3 +1,5 @@
+Código básico de una barra de menú en Bootstrap:  
+
 ```html
 <!DOCTYPE html>
 <html lang="es">
@@ -39,4 +41,8 @@
 
 </body>
 </html>
-```
+```  
+
+En el navegador veríamos:  
+
+![](http://grabilla.com/05c0e-222b4645-6bca-4103-aecc-1017ae6eabad.png)
