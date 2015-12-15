@@ -22,6 +22,8 @@ Comprobamos en el navegador:
 
 ![](http://grabilla.com/05c0f-e7663321-d145-40bb-9f39-4ed5ec50671b.png)  
 
+Avanzando en el ejercicio:  
+
 ```html
 <!DOCTYPE html>
 <html lang="es">
