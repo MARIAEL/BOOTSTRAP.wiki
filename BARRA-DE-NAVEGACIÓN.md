@@ -60,7 +60,7 @@ En el navegador veríamos:
   	height: 1500px;
   }
   #intro{
-  	background: url(purpalt.png) repeat;
+  	background: url(http://indinet.es/codiad/workspace/IFCT0110/img/purpalt.png) repeat;
   	padding: 100px 15px 60px;
   	color: #fff;
   }
@@ -127,7 +127,7 @@ En el navegador veríamos:
 			
 			<div class="row">
 				<div class="col-xs-3">
-					<img class="img-responsive tpad " src="moveMe.png">
+					<img class="img-responsive tpad " src="http://indinet.es/codiad/workspace/IFCT0110/img/moveMe.png">
 				</div>
 				
 				<div class="col-xs-9">
@@ -151,7 +151,7 @@ En el navegador veríamos:
  							conservatori@lliria.es</p>
 					</div>
 					<div class="col-xs-4">
-						<img src="pianochello.png">
+						<img src="http://conservatoriolliria.com/site/templates/images/pianochello.png">
 					</div>
 					<div class="col-xs-4">
 						<ul>
