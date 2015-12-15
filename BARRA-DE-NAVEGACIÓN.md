@@ -171,4 +171,7 @@ En el navegador veríamos:
 
 </body>
 </html>
-```
+```  
+
+En el navegador veremos:  
+
