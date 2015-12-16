@@ -288,3 +288,7 @@ El código completo de la web con los estilos que hemos definido sería el sigui
 </body>
 </html>
 ```
+
+En el navegador:  
+
+![](http://grabilla.com/05c10-29b40499-7300-4f87-b7e3-96551a45aec8.png)
