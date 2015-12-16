@@ -1,3 +1,5 @@
+Código básico de un carousel  
+
 ```html
 <!DOCTYPE html>
 <html lang="en">
@@ -65,3 +67,7 @@
 </body>
 </html>
 ```
+En el navegador veríamos esto:  
+![](http://grabilla.com/05c10-5fc6eade-378f-4fe3-aa9d-1fddd6cbcc5b.png)
+
+Nos faltaría ajustar los tamaños de las fotografías para que fueran todas iguales.  
