@@ -71,3 +71,95 @@ En el navegador veríamos esto:
 ![](http://grabilla.com/05c10-5fc6eade-378f-4fe3-aa9d-1fddd6cbcc5b.png)
 
 Nos faltaría ajustar los tamaños de las fotografías para que fueran todas iguales.  
+
+#Otro carousel  
+
+```html
+
+	<!-- carousel start -->
+<div id="myCarousel" class="carousel slide">
+	<ol class="carousel-indicators">
+	        <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+	        <li data-target="#myCarousel" data-slide-to="1"></li>
+	        <li data-target="#myCarousel" data-slide-to="2"></li>
+	</ol>
+	<div class="carousel-inner">
+		<div class="item active">
+			<img src="./assets/img/slide1.jpg" alt="">
+			<div class="container active">
+				<div class="carousel-caption">
+					<h1>MUÉVEME</h1>
+					<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Deserunt autem voluptatum voluptatem tenetur laudantium maxime, placeat perferendis soluta recusandae odit? Illo itaque, porro praesentium sunt accusantium eius illum quae harum.</p>
+					<p><a href="" class="brn btn-primary btn-large">entra hoy</a></p>
+				</div>
+			</div>
+		</div>
+		<div class="item">
+			<img src="./assets/img/slide2.jpg" alt="">
+			<div class="container">
+				<div class="carousel-caption">
+						<h1>MUÉVEME</h1>
+						<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Deserunt autem voluptatum voluptatem tenetur laudantium maxime, placeat perferendis soluta recusandae odit? Illo itaque, porro praesentium sunt accusantium eius illum quae harum.</p>
+						<p><a href="" class="brn btn-primary btn-large">entra hoy</a></p>
+				</div>
+			</div>
+		</div>
+
+		<div class="item">
+			<img src="./assets/img/slide3.jpg" alt="">
+			<div class="container">
+				<div class="carousel-caption">
+					<h1>MUÉVEME</h1>
+					<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Deserunt autem voluptatum voluptatem tenetur laudantium maxime, placeat perferendis soluta recusandae odit? Illo itaque, porro praesentium sunt accusantium eius illum quae harum.</p>
+					<p><a href="" class="brn btn-primary btn-large">entra hoy</a></p>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<a class="left carousel-control" href="#myCarousel" data-slide="prev"><span class="glyphicon glyphicon-chevron-left"></span></a>
+	<a class="right carousel-control" href="#myCarousel" data-slide="next"><span class="glyphicon glyphicon-chevron-right"></span></a>
+</div>
+	<!-- carousel end -->
+```
+
+Y los estilos  
+
+```html
+.carousel-caption{
+    z-index: 10;
+  }
+  .carousel-inner > .item >img{
+    position: absolute;
+    top: 50px;
+    left: 0;
+    min-width: 100%;
+    height: auto;
+  }
+  .carousel-inner > .item{
+    height: 500px;
+  }
+  @media(min-width: 768px){
+    .carousel-inner > .item{
+    height: 700px;
+    }
+  }
+```  
+Y los scripts  
+
+```html
+	<!--footer end-->
+	<script>
+	$(function(){
+		$('.carousel').carousel({
+			interval: 4000
+		})
+	})
+	</script>
+</body>
+</html>
+```
+
+En el navegador:  
+
+![](http://grabilla.com/05c15-b9abfa6a-1478-4be4-a5a0-c7203b987539.png)
