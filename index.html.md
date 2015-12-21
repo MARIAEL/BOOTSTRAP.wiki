@@ -1,3 +1,4 @@
+```html
  html,body{
   	font-family: 'lato', sans-serif;
   	font-weight: 300;
@@ -60,3 +61,5 @@
   .ft_space{
   	padding: 0 10px;
   }
+
+```
