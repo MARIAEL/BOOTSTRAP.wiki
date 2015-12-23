@@ -1,7 +1,154 @@
 Código html  
 
 ```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
 
+  <title>contacto</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href='https://fonts.googleapis.com/css?family=Lato:400,300' rel='stylesheet' type='text/css'>
+  <link href='https://fonts.googleapis.com/css?family=Abel' rel='stylesheet' type='text/css'>
+  <link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+  <script src="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/js/bootstrap.min.js"></script>
+  <link rel="stylesheet" href="./assets/styles/estilo.css">
+  
+</head>
+<body>
+	<!-- Navigation start -->
+	<nav class="navbar navbar-inverse navbar-fixed-top" role="navigation">
+		<div class="navbar-header">
+		<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+		<span class="sr-only"></span>
+		<span class="icon-bar"></span>
+		<span class="icon-bar"></span>
+		<span class="icon-bar"></span>
+		</button>	
+		<a class="navbar-brand" href="index.html"></a>
+		</div>
+	<div class="navbar-collapse colapse">
+		<ul class="nav navbar-nav">
+			<li><a href="index.html">Inicio</a></li>
+			<li><a href="blog.html">Blog</a></li>
+			<li><a href="clientes.html">Clientes</a></li>
+			<li class="active"><a href="contacto.html">Contacto</a></li>
+			<!-- class dropdown start -->
+			<li class="dropdown">
+				<a href="#" class="dopdrown-togle" data-toggle="dropdown">Redes Sociales <b class="caret"></b></a>	
+				<ul class="dropdown-menu">
+					<li><a href="https://es-es.facebook.com">Facebook</a></li>
+					<li><a href="https://www.google.es">Google +</a></li>
+					<li><a href="https://twitter.com">Twitter</a></li>
+				</ul>
+				
+			</li>
+			<!-- class dropdown end -->
+			<li class="dropdown">
+				<a href="#" class="dopdrown-togle" data-toggle="dropdown">Entidades Bancarias <b class="caret"></b></a>	
+				<ul class="dropdown-menu">
+					<li><a href="https://www.bancosantander.es">Santander</a></li>
+					<li><a href="https://www.bbva.es">BBVA +</a></li>
+					<li><a href="http://caixa.caixaontinyent.es/">Caixa Ontinyent</a></li>
+				</ul>
+			</li>
+		</ul>
+	</div>	
+	</nav>
+	<!-- Navigation end -->
+
+	<!-- intro start -->
+	<div id="intro">
+		<div class="container">
+			
+			<div class="row">
+				<div class="col-xs-3">
+					<img class="img-responsive tpad " src="./assets/img/moveMe.png">
+				</div>
+				
+				<div class="col-xs-9">
+					<h3>Contacto</h3>
+				</div>
+			</div>
+		</div>
+	
+	</div>
+	<!-- intro end -->
+	
+	<div class="map">
+		<iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d6159.319044770027!2d-0.4202145770770862!3d39.47701991423903!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2ses!4v1450885322791" width="100%" height="100%" frameborder="0" style="border:0" allowfullscreen></iframe>
+	</div>
+	<!--contenido contacto start-->
+	<div class="container padded">
+		<div class="row">
+			<div class="col-sm-8">
+				<h2>Contacta</h2>
+				<hr>
+				<p>Cualquier cosa que quieras saber</p>
+				<form class="form-horizontal" role="form">
+					<div class="form-group">
+						<label for="email" class="col-lg-2 control-label">Email</label>
+						<div class="col-lg-10">
+							<input type="email" class="form-control" id="email" placeholder="correo@electronico.com">
+						</div>
+					</div>
+					<div class="form-group">
+						<label for="mensaje" class="col-lg-2 control-label">Mensaje</label>
+						<div class="col-lg-10">
+							<textarea class="form-control" id="mensaje" placeholder="mensaje" rows="6"></textarea>
+						</div>
+					</div>
+					<div class="form-group">
+						<div class="col-lg-offset-2 col-lg-10">
+							<a href="" class="btn btn-default btn-lg">Enviar</a>
+						</div>
+					</div>
+				</form>
+			</div>
+			<div class="col-sm-4">
+				
+			</div>
+		</div>
+	</div>
+	<!--contenido contacto end-->
+	
+	
+	<!--footer start-->
+<div class="container-fluid footer">
+	<div class="container">
+		<div class="row">
+			<footer>
+				<div class="pull-left ft_space">
+					<address>
+						<h3>Tame</h3>
+						<span class="glyphicon glyphicon-map-marker" aria-hidden="true"></span> 
+						Gregorio Gea, 61 <br>
+						&nbsp&nbsp&nbsp Mislata </a> <br>
+						<a href="mailto: tame@formacion.com">
+						<span class="glyphicon glyphicon-envelope" aria-hidden="true"></span> tame@formacion.com</a> <br>
+						<a href="tel: 96 3597244">
+						<span class="glyphicon glyphicon-phone" aria-hidden="true"></span> 96 3597244</a> <br>
+					</address>
+				</div>
+				<div class="pull-right ft_space">
+					<img src="./assets/img/moveMe.png" class= "img-responsive" alt="">
+					<p>&copy; Copyright 2015</p>
+				</div>
+			</footer>
+		</div>
+	</div>
+</div>
+	<!--footer end-->
+	<script>
+	$(function(){
+		$('.carousel').carousel({
+			interval: 4000
+		})
+	})
+	</script>
+</body>
+</html>
 ```
 
 Código css  
